@@ -41,12 +41,12 @@ Total: **5,526** lines of code across **78** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 1 | 0 | 5 | 4 |
-| last60d | 2026-09-30 | 0 | 23 | 8 | 0 | 6 | 25 |
-| 90d | 2026-08-31 | 0 | 37 | 8 | 0 | 6 | 45 |
-| last180d | 2026-06-02 | 0 | 174 | 28 | 1 | 14 | 195 |
-| 360d | 2025-12-04 | 0 | 271 | 28 | 38 | 21 | 333 |
-| last720d | 2024-12-09 | 0 | 271 | 28 | 38 | 21 | 354 |
+| 30d | 2026-10-31 | 0 | 4 | 1 | 0 | 5 | 4 |
+| last60d | 2026-10-01 | 0 | 22 | 7 | 0 | 6 | 25 |
+| 90d | 2026-09-01 | 0 | 37 | 8 | 0 | 6 | 45 |
+| last180d | 2026-06-03 | 0 | 172 | 28 | 1 | 14 | 195 |
+| 360d | 2025-12-05 | 0 | 271 | 28 | 38 | 21 | 333 |
+| last720d | 2024-12-10 | 0 | 271 | 28 | 38 | 21 | 354 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sentry-for-ai lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:44:01Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:24:35Z._
