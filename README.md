@@ -31,22 +31,22 @@ Total: **5,526** lines of code across **78** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 283 · **Forks**: 40 · **Open issues**: 61 · **Contributors**: 134
+- **Stars**: 284 · **Forks**: 40 · **Open issues**: 62 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 274 · **Open PRs**: 29 · **Closed issues**: 38 · **Open issues**: 23 · **Commits**: 359
+- **Releases**: 0 · **Merged PRs**: 275 · **Open PRs**: 29 · **Closed issues**: 38 · **Open issues**: 24 · **Commits**: 360
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 2 | 0 | 5 | 0 |
-| last60d | 2026-10-07 | 0 | 23 | 6 | 0 | 5 | 0 |
-| 90d | 2026-09-07 | 0 | 38 | 9 | 0 | 6 | 0 |
-| last180d | 2026-06-09 | 0 | 169 | 29 | 1 | 14 | 0 |
-| 360d | 2025-12-11 | 0 | 274 | 29 | 38 | 21 | 0 |
-| last720d | 2024-12-16 | 0 | 274 | 29 | 38 | 21 | 359 |
+| 30d | 2026-11-08 | 0 | 5 | 2 | 0 | 6 | 10 |
+| last60d | 2026-10-09 | 0 | 22 | 6 | 0 | 6 | 29 |
+| 90d | 2026-09-09 | 0 | 38 | 9 | 0 | 7 | 49 |
+| last180d | 2026-06-11 | 0 | 169 | 29 | 1 | 15 | 190 |
+| 360d | 2025-12-13 | 0 | 275 | 29 | 38 | 22 | 336 |
+| last720d | 2024-12-18 | 0 | 275 | 29 | 38 | 22 | 360 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sentry-for-ai lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:25:30Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:02:51Z._
