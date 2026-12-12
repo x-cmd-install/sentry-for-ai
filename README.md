@@ -31,7 +31,7 @@ Total: **5,526** lines of code across **78** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 288 · **Forks**: 40 · **Open issues**: 62 · **Contributors**: 134
+- **Stars**: 289 · **Forks**: 40 · **Open issues**: 62 · **Contributors**: 134
 
 ## Totals (cumulative)
 
@@ -41,12 +41,12 @@ Total: **5,526** lines of code across **78** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 5 | 3 | 0 | 5 | 11 |
-| last60d | 2026-10-12 | 0 | 23 | 7 | 0 | 6 | 30 |
-| 90d | 2026-09-12 | 0 | 39 | 8 | 0 | 7 | 50 |
-| last180d | 2026-06-14 | 0 | 168 | 19 | 1 | 15 | 191 |
-| 360d | 2025-12-16 | 0 | 276 | 19 | 38 | 22 | 337 |
-| last720d | 2024-12-21 | 0 | 276 | 19 | 38 | 22 | 361 |
+| 30d | 2026-11-12 | 0 | 5 | 3 | 0 | 5 | 11 |
+| last60d | 2026-10-13 | 0 | 23 | 7 | 0 | 6 | 30 |
+| 90d | 2026-09-13 | 0 | 39 | 8 | 0 | 7 | 50 |
+| last180d | 2026-06-15 | 0 | 160 | 18 | 1 | 13 | 191 |
+| 360d | 2025-12-17 | 0 | 276 | 19 | 38 | 22 | 337 |
+| last720d | 2024-12-22 | 0 | 276 | 19 | 38 | 22 | 361 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sentry-for-ai lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:52:01Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:15:58Z._
