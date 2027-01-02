@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:54:26Z
+  collectedAt: 2027-01-02T07:06:59Z
 timeline:
   created: 2025-11-10
   lastCommit: 2026-12-29
@@ -30,23 +30,23 @@ language:
 totalBytes: 184321
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 3
-    openPR: 5
+    openPR: 4
     closedIssue: 0
     openIssue: 4
     commit: 4
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 10
+    mergedPR: 9
     openPR: 5
     closedIssue: 0
     openIssue: 9
     commit: 14
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 28
     openPR: 8
@@ -54,15 +54,15 @@ recent:
     openIssue: 10
     commit: 34
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 103
-    openPR: 17
+    mergedPR: 102
+    openPR: 15
     closedIssue: 1
     openIssue: 16
     commit: 143
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 278
     openPR: 20
@@ -70,7 +70,7 @@ recent:
     openIssue: 25
     commit: 339
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 278
     openPR: 20
@@ -86,7 +86,7 @@ total:
   commit: 363
 ---
 path: /home/runner/.x-repo/github.com/getsentry/sentry-for-ai
-collectedAt: 2027-01-01T07:54:29Z
+collectedAt: 2027-01-02T07:07:02Z
 loc:
   TypeScript:
     code: 2567
